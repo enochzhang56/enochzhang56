@@ -10,4 +10,4 @@ Currently looking for entry-level Data Analyst, Business Analyst or BI roles.
 - **Analysis & Reporting:** Excel, Google Sheets, Jupyter
 - **Methods:** regression, machine learning, statistical inference, ETL, dashboard design
 
-Take a look at my projects! 
+Please feel free to take a look at my projects! 
