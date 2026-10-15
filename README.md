@@ -1,16 +1,13 @@
-## Hi there 👋
+## 👋 Let Me Introduce Myself! 
 
-<!--
-**enochzhang56/enochzhang56** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello, I am Enoch! I am a self-studied data analyst who graduated UCLA with a BA in Philosophy. 
+Currently looking for entry-level Data Analyst, Business Analyst or BI roles. 
 
-Here are some ideas to get you started:
+### Tools / Skills 
+- **Languages:** SQL, Python
+- **Databases:** PostgreSQL, Google BigQuery
+- **Visualization:** Tableau, PowerBI coming soon!
+- **Analysis & Reporting:** Excel, Google Sheets, Jupyter
+- **Methods:** regression, machine learning, statistical inference, ETL, dashboard design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Take a look at my projects! 
