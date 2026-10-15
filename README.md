@@ -6,7 +6,7 @@ Currently looking for entry-level Data Analyst, Business Analyst or BI roles.
 ### Tools / Skills 
 - **Languages:** SQL, Python
 - **Databases:** PostgreSQL, Google BigQuery
-- **Visualization:** Tableau, PowerBI coming soon!
+- **Visualization:** Tableau
 - **Analysis & Reporting:** Excel, Google Sheets, Jupyter
 - **Methods:** regression, machine learning, statistical inference, ETL, dashboard design
 
