@@ -11,3 +11,6 @@ Currently looking for entry-level Data Analyst, Business Analyst or BI roles.
 - **Methods:** regression, machine learning, statistical inference, ETL, dashboard design
 
 Please feel free to take a look at my projects! 
+
+### Connect with me! 
+[Linkedin](http://linkedin.com/in/enoch-zhang-b83b1522a/)
