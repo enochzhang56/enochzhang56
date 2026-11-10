@@ -10,7 +10,11 @@ Currently looking for entry-level Data Analyst, Business Analyst or BI roles.
 - **Analysis & Reporting:** Excel, Google Sheets, Jupyter
 - **Methods:** regression, machine learning, statistical inference, ETL, dashboard design
 
-Please feel free to take a look at my projects! 
+### Project / Repository Overview 
+- **AAPL Stock Turnover:** Analyzing movement in Apple Stock for larger investors, giving business recommendations for smaller investors. Python 
+- **FDIC Community Bank:** Identifying strong community banks in California. Recommends stronger banks given KPIs. EXCEL
+- **SQL Roadmap:** Comprehensive SQL skills guide with roadmap, explanations, practice problems, and interview prep. SQL
+- **EXCEL Roadmap:** Comprehensive EXCEL skills guide with roadmap and explanations. EXCEL
 
 ### Connect with me! 
 [Linkedin](http://linkedin.com/in/enoch-zhang-b83b1522a/)
