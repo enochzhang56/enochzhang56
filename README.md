@@ -13,7 +13,7 @@ Currently looking for entry-level Data Analyst, Business Analyst or BI roles.
 ### Project / Repository Overview 
 - **AAPL Stock Turnover:** Analyzing movement in Apple Stock for larger investors, giving business recommendations for smaller investors. Python 
 - **Telco Churn:** Identified customer churn segments and gave reccomendations on how to reduce churn rate. EXCEL 
-- **SQL Roadmap:** Comprehensive SQL skills guide with roadmap, explanations, practice problems, and interview prep. SQL
+- **Brazilian ECommerce:** Analyzing late-delivery vs repeat customers and offering recommendations to increase repeat buyers. SQL
 - **FDIC Community Bank:** Identifying strong community banks in California. Recommends stronger banks given KPIs. EXCEL
 
 ### Connect with me! 
